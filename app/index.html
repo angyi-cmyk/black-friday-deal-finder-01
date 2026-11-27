@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Black Friday 2026 Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>Friday Finds <span class="gold">— Black Friday 2026</span></h1>
+  <p>Real deals, checked on Nov 27 — every price read in a deals source that names the store. No inflated “was” prices, no filler.</p>
+</header>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Search deals — try “AirPods” or “TV”…" aria-label="Search deals">
+  <label>Category <select id="category"><option value="all">All categories</option></select></label>
+  <label>Store <select id="store"><option value="all">All stores</option></select></label>
+  <label>Min. discount <select id="discount">
+    <option value="0" selected>Any</option>
+    <option value="25">25% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="discount" selected>Biggest discount</option>
+    <option value="price">Lowest price</option>
+    <option value="saving">Biggest saving</option>
+  </select></label>
+</div>
+<p id="count"></p>
+<main id="app"></main>
+<footer>
+  How this finder works: each deal lists the store, the sale price, the usual price and the moment the price was checked, with the source that reported it. The verdict on each deal — NEW LOW, STRONG PRICE or ROUTINE SALE — says whether the cut is really a bargain, with the evidence in one line. Prices were checked Nov 27, 6:30 PM ET; stores change prices fast during Black Friday week, so confirm at the store before you buy.
+</footer>
+</body>
+</html>
